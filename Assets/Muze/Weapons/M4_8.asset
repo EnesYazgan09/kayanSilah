@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75b52dde673669c4b950de1711522dcd, type: 3}
+  m_Name: M4_8
+  m_EditorClassIdentifier: Assembly-CSharp::Muze.MuzeWeaponDefinition
+  displayName: M4
+  model: {fileID: 1117582899397640, guid: 689946d975a0e55449b1e7ae41933e73, type: 3}
+  surfaceMaterial: {fileID: 2100000, guid: 0f09c9be8bbfbe34aac0b619713f1941, type: 2}
+  automatic: 1
+  magazineSize: 30
+  startingReserve: 180
+  pellets: 1
+  damage: 23
+  roundsPerMinute: 650
+  reloadSeconds: 1.9
+  range: 140
+  hipSpread: 1.3
+  aimSpread: 0.06
+  recoil: 0.352
+  impulse: 5
+  hipPosition: {x: 0.24, y: -0.17, z: 0.5}
+  aimPosition: {x: 0, y: -0.1, z: 0.42}
+  modelEuler: {x: 0, y: 180, z: 0}
+  modelLength: 0.76
+  muzzleLocal: {x: 0.000055997167, y: 0.058362912, z: -0.33934537}
+  calibratedMuzzle: 1
+  rightGrip: {x: 0.025, y: -0.055, z: -0.12}
+  leftGrip: {x: -0.045, y: -0.045, z: 0.12}
+  calibratedGrips: 1
+  rightPalmLocal: {x: -0.02, y: -0.025, z: 0.17}
+  leftPalmLocal: {x: 0.003, y: 0.031609938, z: -0.135}
+  rightPalmEuler: {x: 345.96375, y: 0.00000044002485, z: 90}
+  leftPalmEuler: {x: -0, y: 90, z: 0}
+  rightFingerCurl: 65
+  leftFingerCurl: 68
+  sightLocal: {x: 0, y: 0.11189776, z: 0.11044978}
+  calibratedSight: 1
+  aimEyeRelief: 0.21
+  aimFieldOfView: 55
+  useScope: 0
+  scopePrefab: {fileID: 0}
+  fireSound: {fileID: 8300000, guid: d9117cf479792ed4eb0b7a9b33aa5948, type: 3}
+  reloadSound: {fileID: 8300000, guid: 02cf3027620290b43b351c838a4ad701, type: 3}
+  emptySound: {fileID: 8300000, guid: b6ecc417e10dea240b50587062a13f42, type: 3}
+  fireVolume: 0.72
+  firePitchVariation: 0.025
+  horizontalRecoil: 0.066
+  cameraRecovery: 12
+  maximumCameraRise: 2.53
+  aimedRecoilMultiplier: 0.45
+  weaponKickback: 0.0132
+  weaponMuzzleRise: 0.77
+  weaponRecovery: 22
+  maximumWeaponRise: 1.98

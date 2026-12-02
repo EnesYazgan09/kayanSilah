@@ -1,0 +1,79 @@
+# Unity generated data
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE and editor generated files
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.suo
+*.tmp_proj
+*.unityproj
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.orig
+*.swp
+*.bak
+sysinfo.txt
+crashlytics-build.properties
+
+# Local agent instructions are not project documentation
+/AGENTS.md
+
+# Third-party Unity packages are downloaded separately; preserve their .meta files
+# so Unity references can resolve after the original packages are imported.
+/Assets/Synty/**
+!/Assets/Synty/**/
+!/Assets/Synty/**/*.meta
+/Assets/Low Poly Weapons VOL.1/**
+!/Assets/Low Poly Weapons VOL.1/**/
+!/Assets/Low Poly Weapons VOL.1/**/*.meta
+
+# Raw models, textures and audio are omitted from the public repository.
+Assets/**/*.fbx
+Assets/**/*.obj
+Assets/**/*.blend
+Assets/**/*.dae
+Assets/**/*.3ds
+Assets/**/*.gltf
+Assets/**/*.glb
+Assets/**/*.png
+Assets/**/*.jpg
+Assets/**/*.jpeg
+Assets/**/*.tga
+Assets/**/*.tif
+Assets/**/*.tiff
+Assets/**/*.psd
+Assets/**/*.bmp
+Assets/**/*.exr
+Assets/**/*.hdr
+Assets/**/*.wav
+Assets/**/*.mp3
+Assets/**/*.ogg
+Assets/**/*.aiff
+Assets/**/*.aif
+Assets/**/*.flac
+Assets/**/*.mp4
+Assets/**/*.mov

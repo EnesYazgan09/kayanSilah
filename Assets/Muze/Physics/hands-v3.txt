@@ -1,0 +1,1 @@
+Original Polygon hands, joined to closed first-person sleeves at runtime.

@@ -1,0 +1,1 @@
+Tree and rock bounds and colliders are outside the movement-course corridors.

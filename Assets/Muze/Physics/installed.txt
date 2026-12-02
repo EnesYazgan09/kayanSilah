@@ -1,0 +1,1 @@
+16 driven physical bones; animation target is hidden.

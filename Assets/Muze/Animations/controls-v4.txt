@@ -1,0 +1,1 @@
+Aligned sights, directional speed-matched animation, knockout-only ragdoll.

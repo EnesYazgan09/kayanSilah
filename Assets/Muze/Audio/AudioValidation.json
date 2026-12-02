@@ -1,0 +1,107 @@
+[
+  {
+    "file": "M1911_Shot.wav",
+    "seconds": 0.3,
+    "rms": 0.1389,
+    "peak": 0.86,
+    "sha256": "c59f14704c80863b93d4ae4cc9e09c3d0e5d44dc001a22185118bd5c68aaef36"
+  },
+  {
+    "file": "M1911_Reload.wav",
+    "seconds": 1.35,
+    "rms": 0.0402,
+    "peak": 0.65,
+    "sha256": "896f60de6c99ad7feb4d5cef3330727daab84e45a67fd902aeb0fa48083dfd19"
+  },
+  {
+    "file": "M1911_Empty.wav",
+    "seconds": 0.11,
+    "rms": 0.051,
+    "peak": 0.55,
+    "sha256": "257f0bb81b21ba241de5fc5075a1adce9443d49dfbb0d3d2b64b27f4fa91c2d7"
+  },
+  {
+    "file": "M4_8_Shot.wav",
+    "seconds": 0.25,
+    "rms": 0.1687,
+    "peak": 0.86,
+    "sha256": "8507e6e0defc4e4ed284388ff4b7bffbfcf8d042ed6a16e8a0a8f005dae45318"
+  },
+  {
+    "file": "M4_8_Reload.wav",
+    "seconds": 1.9,
+    "rms": 0.0314,
+    "peak": 0.65,
+    "sha256": "29c2408dc25cdc074ca2292056ad7e84da205ebe35d699cb531f07a479418cfe"
+  },
+  {
+    "file": "M4_8_Empty.wav",
+    "seconds": 0.11,
+    "rms": 0.0462,
+    "peak": 0.55,
+    "sha256": "923c56a2095a4340b9ecf87ab1ce0db73efe91ce1e676d8920ece66096a4bd6d"
+  },
+  {
+    "file": "Uzi_Shot.wav",
+    "seconds": 0.16,
+    "rms": 0.1455,
+    "peak": 0.86,
+    "sha256": "a26f9161f9a063dac8795079a741ac54e10e67ef6a7d3076623a3cac644a1a05"
+  },
+  {
+    "file": "Uzi_Reload.wav",
+    "seconds": 1.65,
+    "rms": 0.0261,
+    "peak": 0.65,
+    "sha256": "f93e33f3007e42c56a1a9bc36537270e48de371ce08735c448c08134c0edf0e2"
+  },
+  {
+    "file": "Uzi_Empty.wav",
+    "seconds": 0.11,
+    "rms": 0.0539,
+    "peak": 0.55,
+    "sha256": "3de89036e350bda142bc4dc887dc854b34bf3e0086c240605b04142e4e839553"
+  },
+  {
+    "file": "Bennelli_M4_Shot.wav",
+    "seconds": 0.65,
+    "rms": 0.1671,
+    "peak": 0.86,
+    "sha256": "1e40076e41ffff88ee7dfc5f9bb28bb4108633d3e4b59ad166146ff86c8b5f69"
+  },
+  {
+    "file": "Bennelli_M4_Reload.wav",
+    "seconds": 2.2,
+    "rms": 0.0317,
+    "peak": 0.65,
+    "sha256": "c0f8b53ab0c37416de38dd2931fe7de348d7cc5803d93f687f835ba96393f370"
+  },
+  {
+    "file": "Bennelli_M4_Empty.wav",
+    "seconds": 0.11,
+    "rms": 0.053,
+    "peak": 0.55,
+    "sha256": "8c989b85dc929a1bb47be12c394295828469264bb2a8b6f2d9eb611d13f52d71"
+  },
+  {
+    "file": "M107_Shot.wav",
+    "seconds": 0.82,
+    "rms": 0.1782,
+    "peak": 0.86,
+    "sha256": "f6299264dfd2804eac0366e1ef8931959ec0dbae10254eec97c3228cf948c210"
+  },
+  {
+    "file": "M107_Reload.wav",
+    "seconds": 2.5,
+    "rms": 0.0282,
+    "peak": 0.65,
+    "sha256": "4952817f878f6510ac8147f507562ea77a8ee9e10b813a7e79092c10d261d415"
+  },
+  {
+    "file": "M107_Empty.wav",
+    "seconds": 0.11,
+    "rms": 0.0496,
+    "peak": 0.55,
+    "sha256": "7b3a20234a07424af649192ca4832db0c45a71fc760382593925ca2f04500b1e"
+  }
+]

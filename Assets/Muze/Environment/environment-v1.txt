@@ -1,0 +1,1 @@
+Shelter, marked lanes, true distances, forest, coast, equipment bay and walkable movement course.

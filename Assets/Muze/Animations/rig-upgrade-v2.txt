@@ -1,0 +1,1 @@
+Quaternius CC0 humanoid animations and model-space barrel calibration installed.

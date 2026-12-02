@@ -1,0 +1,1 @@
+Original rock colliders are clear of stairs, ramp and crouch passage.

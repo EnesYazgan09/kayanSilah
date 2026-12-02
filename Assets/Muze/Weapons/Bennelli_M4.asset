@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75b52dde673669c4b950de1711522dcd, type: 3}
+  m_Name: Bennelli_M4
+  m_EditorClassIdentifier: Assembly-CSharp::Muze.MuzeWeaponDefinition
+  displayName: POMPALI
+  model: {fileID: 1236257789494122, guid: 8b0b86b42def11849a8eba21f4a6a684, type: 3}
+  surfaceMaterial: {fileID: 2100000, guid: 0f09c9be8bbfbe34aac0b619713f1941, type: 2}
+  automatic: 0
+  magazineSize: 6
+  startingReserve: 48
+  pellets: 8
+  damage: 15
+  roundsPerMinute: 90
+  reloadSeconds: 2.2
+  range: 140
+  hipSpread: 4.5
+  aimSpread: 2.4
+  recoil: 2.42
+  impulse: 5
+  hipPosition: {x: 0.24, y: -0.17, z: 0.5}
+  aimPosition: {x: 0, y: -0.1, z: 0.42}
+  modelEuler: {x: 0, y: 180, z: 0}
+  modelLength: 0.85
+  muzzleLocal: {x: 0, y: -4.5781567e-21, z: -0.47942215}
+  calibratedMuzzle: 1
+  rightGrip: {x: 0.025, y: -0.055, z: -0.12}
+  leftGrip: {x: -0.045, y: -0.045, z: 0.12}
+  calibratedGrips: 1
+  rightPalmLocal: {x: -0.022, y: -0.063, z: 0.2}
+  leftPalmLocal: {x: -0.008, y: -0.049630955, z: -0.09}
+  rightPalmEuler: {x: 345.96375, y: 0.00000044002485, z: 90}
+  leftPalmEuler: {x: -0, y: 90, z: 0}
+  rightFingerCurl: 65
+  leftFingerCurl: 68
+  sightLocal: {x: 0, y: 0.032693215, z: 0.1313114}
+  calibratedSight: 1
+  aimEyeRelief: 0.21
+  aimFieldOfView: 55
+  useScope: 0
+  scopePrefab: {fileID: 0}
+  fireSound: {fileID: 8300000, guid: 0f265192354bdfd4e96bdd0caffd3334, type: 3}
+  reloadSound: {fileID: 8300000, guid: 334945d6c21363940af7911a0b3b5a60, type: 3}
+  emptySound: {fileID: 8300000, guid: f6f80e23c6517b54faa814f59bdaac49, type: 3}
+  fireVolume: 0.9
+  firePitchVariation: 0.025
+  horizontalRecoil: 0.198
+  cameraRecovery: 10
+  maximumCameraRise: 6.05
+  aimedRecoilMultiplier: 0.45
+  weaponKickback: 0.0528
+  weaponMuzzleRise: 5.06
+  weaponRecovery: 18
+  maximumWeaponRise: 6.05
